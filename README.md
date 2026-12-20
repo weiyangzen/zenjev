@@ -67,3 +67,7 @@ scripts/zenjev_services.sh evidence       # 冻结验收证据
 ```
 
 权威实施计划见 [`Docs/stage0_zenjev_blueprint.md`](Docs/stage0_zenjev_blueprint.md),运维手册见 [`Docs/runbooks/perpetual_operations.md`](Docs/runbooks/perpetual_operations.md)。
+
+## License
+
+**Apache-2.0 + No Claude Exclusion** (`LicenseRef-Apache-2.0-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies.
